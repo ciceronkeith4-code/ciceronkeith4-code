@@ -245,15 +245,15 @@ I'm **Keith Ciceron**, a Software Developer from the Philippines passionate abou
 <div align="center">
 
 <p>
-  <img src="https://github-profile-trophy.vercel.app/?username=ciceronkeith4-code&theme=algolia&no-frame=true&no-bg=true&margin-w=8" width="100%" alt="GitHub Profile Trophies" />
+  <img src="https://github-trophies.vercel.app/?username=ciceronkeith4-code&theme=algolia&no-frame=true&no-bg=true&margin-w=8" width="100%" alt="GitHub Profile Trophies" />
 </p>
 
 <p>
   <a href="https://github.com/ciceronkeith4-code">
-    <img height="175" src="https://github-readme-stats.vercel.app/api?username=ciceronkeith4-code&show_icons=true&theme=transparent&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub Statistics" />
+    <img height="175" src="https://github-stats-extended.vercel.app/api?username=ciceronkeith4-code&show_icons=true&theme=transparent&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub Statistics" />
   </a>
   <a href="https://github.com/ciceronkeith4-code">
-    <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ciceronkeith4-code&layout=compact&theme=transparent&hide_border=true&langs_count=8" alt="Most Used Languages" />
+    <img height="175" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ciceronkeith4-code&layout=compact&theme=transparent&hide_border=true&langs_count=8" alt="Most Used Languages" />
   </a>
 </p>
 
@@ -270,7 +270,6 @@ I'm **Keith Ciceron**, a Software Developer from the Philippines passionate abou
 </p>
 
 </div>
-
 ---
 
 <div align="center">
