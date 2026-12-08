@@ -1,348 +1,352 @@
-<div align="center">
+&#x20;\<div align="center">
 
-<img src="https://keithciceron.vercel.app/logo-kc.png" width="82" alt="Keith Ciceron"/>
+\<img src="[https://keithciceron.vercel.app/logo-kc.png](https://keithciceron.vercel.app/logo-kc.png)" width="90" alt="KC Logo"/>
 
-# Keith Ciceron
+# KEITH CICERON
 
-### Software Developer
+### Software Developer | Full-Stack Developer
 
-**Full-Stack Development · System Design · UI/UX**
+**FULL-STACK DEVELOPMENT · SYSTEM ARCHITECTURE · UI/UX DESIGN**
 
-Building modern web applications with thoughtful interfaces, reliable systems, and practical user experiences.
+Building practical digital solutions, intelligent web applications, and scalable systems that solve real-world problems.
 
-<br/>
+\<br/>
 
-<a href="https://keithciceron.vercel.app">
-  <img src="https://img.shields.io/badge/PORTFOLIO-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
-</a>
+\<a href="[https://keithciceron.vercel.app](https://keithciceron.vercel.app)">
+\<img src="[https://img.shields.io/badge/PORTFOLIO-111827?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/PORTFOLIO-111827?style=for-the-badge\&logo=vercel\&logoColor=white)"/>
+\</a>
+\<a href="[https://github.com/ciceronkeith4-code](https://github.com/ciceronkeith4-code)">
+\<img src="[https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
+\<a href="[https://www.linkedin.com/in/keith-ciceron](https://www.linkedin.com/in/keith-ciceron)">
+\<img src="[https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
+\</a>
+\<a href="mailto\:ciceronkeith4\@gmail.com">
+\<img src="[https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
+\</a>
 
-<a href="https://www.linkedin.com/in/keith-ciceron">
-  <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
+\<br/>\<br/>
 
-<a href="mailto:ciceronkeith4@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
+\<img src="[https://komarev.com/ghpvc/?username=ciceronkeith4-code&label=PROFILE%20VIEWS&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=ciceronkeith4-code\&label=PROFILE%20VIEWS\&color=0e75b6\&style=flat)" alt="Profile Views"/>
 
-</div>
-
-<br/>
-
-<div align="center">
-
-`React` · `Next.js` · `TypeScript` · `Node.js` · `PHP` · `Java` · `MySQL` · `Supabase`
-
-</div>
+\</div>
 
 ---
 
-## About
+## About Me
 
-I'm a software developer from the Philippines who enjoys building
-**complete digital products** — from the interface users interact with to the backend systems powering them.
+I'm **Keith Ciceron**, a Software Developer from the Philippines passionate about designing, developing, and improving digital products.
 
-My work focuses on creating applications that are:
+I specialize in building complete web-based solutions, from modern user interfaces and responsive websites to backend functionality, database-driven applications, and customized management systems.
 
-**Clean** · **Functional** · **Scalable** · **Easy to use**
+I enjoy transforming ideas into functional applications that address actual business, organizational, educational, and community needs.
 
-<br/>
+My development approach focuses on:
 
-<div align="center">
+- **User-Centered Design** – Creating intuitive and accessible experiences.
+- **System Development** – Building functional applications and management platforms.
+- **Technical Problem Solving** – Identifying issues and implementing practical solutions.
+- **Continuous Improvement** – Refining functionality, performance, and usability.
 
-### What I Do
+\<div align="center">
 
-<table>
-<tr>
+`Clean Code` · `Practical Solutions` · `Scalable Systems` · `User Experience`
 
-<td align="center" width="25%">
-
-### 🎨
-
-**Frontend**
-
-Modern, responsive interfaces and reusable component systems.
-
-</td>
-
-<td align="center" width="25%">
-
-### ⚙️
-
-**Backend**
-
-APIs, authentication, business logic, and system architecture.
-
-</td>
-
-<td align="center" width="25%">
-
-### 🗄️
-
-**Database**
-
-Relational data modeling and reliable application data systems.
-
-</td>
-
-<td align="center" width="25%">
-
-### ✦
-
-**UI/UX**
-
-Wireframes, prototypes, and user-centered interfaces.
-
-</td>
-
-</tr>
-</table>
-
-</div>
+\</div>
 
 ---
 
-## Technology
+## What I Do
 
-<div align="center">
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-### Frontend
+### Frontend Development
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,vite,tailwind,html,css" alt="Frontend"/>
+Developing responsive, interactive, and modern interfaces using component-based architectures and reusable design systems.
 
-<br/><br/>
+\</td>
+\<td width="50%" valign="top">
 
-### Backend & Database
+### Backend Development
 
-<img src="https://skillicons.dev/icons?i=nodejs,php,java,mysql,supabase" alt="Backend and Database"/>
+Building application logic, authentication workflows, REST APIs, and functional server-side solutions.
 
-<br/><br/>
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
+
+### Database & System Development
+
+Designing data structures, integrating databases, and developing customized systems for organizational and business workflows.
+
+\</td>
+\<td width="50%" valign="top">
+
+### UI/UX & Product Design
+
+Creating wireframes, prototypes, design systems, and user-focused interfaces with attention to usability and visual consistency.
+
+\</td>
+\</tr>
+\</table>
+
+---
+
+## Technology Stack
+
+### Frontend Development
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=html,css,javascript,typescript,react,nextjs,vite,tailwind](https://skillicons.dev/icons?i=html,css,javascript,typescript,react,nextjs,vite,tailwind)" alt="Frontend Technologies"/>
+\</p>
+
+### Backend Development
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=nodejs,php,java](https://skillicons.dev/icons?i=nodejs,php,java)" alt="Backend Technologies"/>
+\</p>
+
+### Database & Cloud
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=mysql,supabase,firebase](https://skillicons.dev/icons?i=mysql,supabase,firebase)" alt="Database Technologies"/>
+\</p>
 
 ### Tools & Design
 
-<img src="https://skillicons.dev/icons?i=git,github,vercel,vscode,figma,photoshop" alt="Tools and Design"/>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=git,github,vercel,vscode,figma,photoshop](https://skillicons.dev/icons?i=git,github,vercel,vscode,figma,photoshop)" alt="Development Tools"/>
+\</p>
 
-</div>
+### Development Workflow
+
+- Version Control and Collaborative Development
+- Responsive Web Development
+- API Integration
+- Database-Driven Applications
+- Software Testing and Debugging
+- UI/UX Prototyping
+- AI-Assisted Development Workflows
 
 ---
 
-# Selected Work
+# Selected Projects & Development Works
 
-<table>
-<tr>
+A collection of web applications, portals, management systems, and digital solutions.
 
-<td width="50%" valign="top">
+## Featured Projects
 
-<img src="https://keithciceron.vercel.app/images/projects/nclex-amplified.png" width="100%" alt="NCLEX Amplified Review Center"/>
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-### NCLEX Amplified
+\<img src="[https://keithciceron.vercel.app/images/projects/nclex-amplified.png](https://keithciceron.vercel.app/images/projects/nclex-amplified.png)" width="100%" alt="NCLEX Amplified"/>
 
-Intern management and review center portal with learning resources, intern tools, and administrative monitoring.
+### NCLEX Amplified Review Center
 
-`React` `TypeScript` `Tailwind` `Node.js`
+**Official OJT & Internship Platform**
 
-<br/>
+Developed an internship platform featuring an interactive IT dashboard simulator, Daily Time Record system, certificate preview, internship roadmap, application workflow, and administrative tools.
 
-<a href="https://interns.nclexamplifiedreviewcenter.com">
-<strong>View Project →</strong>
-</a>
+`React` `TypeScript` `Tailwind CSS` `Supabase`
 
-</td>
+\<a href="[https://interns.nclexamplifiedreviewcenter.com](https://interns.nclexamplifiedreviewcenter.com)">\<strong>View Live Project →\</strong>\</a>
 
-<td width="50%" valign="top">
+\</td>
+\<td width="50%" valign="top">
 
-<img src="https://keithciceron.vercel.app/images/projects/onecainta.png" width="100%" alt="ONE CAINTA APP"/>
+\<img src="[https://keithciceron.vercel.app/images/projects/onecainta.png](https://keithciceron.vercel.app/images/projects/onecainta.png)" width="100%" alt="ONE CAINTA"/>
 
 ### ONE CAINTA
 
-Unified municipal portal and public service application for Cainta, Rizal.
+**Municipal Public Service Portal**
+
+A municipal digital platform designed to organize public information, services, announcements, and community-oriented digital experiences.
 
 `PHP` `JavaScript` `MySQL` `PWA`
 
-<br/>
+\<a href="[https://onecainta.com](https://onecainta.com)">\<strong>View Live Project →\</strong>\</a>
 
-<a href="https://onecainta.com">
-<strong>View Project →</strong>
-</a>
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
 
-</td>
+\<img src="[https://keithciceron.vercel.app/images/projects/sscrmnl-itdept-1.png](https://keithciceron.vercel.app/images/projects/sscrmnl-itdept-1.png)" width="100%" alt="JPCS SSCR Manila"/>
 
-</tr>
+### JPCS – SSCR Manila
 
-<tr>
+**Official IT Department Website & Portal**
 
-<td width="50%" valign="top">
+Developed a student-centered organizational platform supporting technical learning, student engagement, announcements, academic resources, and administrative management.
 
-<img src="https://keithciceron.vercel.app/images/projects/sscrmnl-itdept-1.png" width="100%" alt="SSCRMNL IT Department"/>
+`React` `TypeScript` `Vite` `Tailwind CSS` `Supabase`
 
-### SSCRMNL IT Department
+\<a href="[https://jpcs-sscrmnl.vercel.app/](https://jpcs-sscrmnl.vercel.app/)">\<strong>View Live Project →\</strong>\</a>
 
-Student-led computing community platform for technical learning, leadership, and professional connection.
+\</td>
+\<td width="50%" valign="top">
 
-`React` `Vite` `Tailwind` `Supabase`
+\<img src="[https://keithciceron.vercel.app/images/projects/cicerra-1.png](https://keithciceron.vercel.app/images/projects/cicerra-1.png)" width="100%" alt="Cicerra Realty"/>
 
-<br/>
+### Cicerra Realty Services
 
-<a href="https://jpcs-sscrmnl.vercel.app/">
-<strong>View Project →</strong>
-</a>
+**Real Estate Website**
 
-</td>
+A property-focused platform designed to showcase real estate listings, property information, and client inquiry experiences.
 
-<td width="50%" valign="top">
+`Next.js` `React` `TypeScript` `Tailwind CSS`
 
-<img src="https://keithciceron.vercel.app/images/projects/cicerra-1.png" width="100%" alt="Cicerra Realty Services"/>
+\<a href="[https://cicerra-realty-services.vercel.app/](https://cicerra-realty-services.vercel.app/)">\<strong>View Live Project →\</strong>\</a>
 
-### Cicerra Realty
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
 
-Real estate platform for property discovery, detailed listings, and client inquiries.
-
-`Next.js` `React` `TypeScript` `Tailwind`
-
-<br/>
-
-<a href="https://cicerra-realty-services.vercel.app/">
-<strong>View Project →</strong>
-</a>
-
-</td>
-
-</tr>
-
-<tr>
-
-<td width="50%" valign="top">
-
-<img src="https://keithciceron.vercel.app/images/projects/connect-dashboard.png" width="100%" alt="SSCRecoletos Connect"/>
+\<img src="[https://keithciceron.vercel.app/images/projects/connect-dashboard.png](https://keithciceron.vercel.app/images/projects/connect-dashboard.png)" width="100%" alt="SSCRecoletos Connect"/>
 
 ### SSCRecoletos Connect
 
-Monitoring and evaluation platform with custom surveys, forms, and visual dashboards.
+**Monitoring & Evaluation Platform**
+
+A school project focused on digital monitoring, evaluation, custom forms, surveys, and visual reporting dashboards.
 
 `React` `TypeScript` `Shadcn UI` `Supabase`
 
-<br/>
+\<sub>Academic Project\</sub>
 
-<sub>School Project</sub>
+\</td>
+\<td width="50%" valign="top">
 
-</td>
-
-<td width="50%" valign="top">
-
-<img src="https://keithciceron.vercel.app/images/projects/library-login.png" width="100%" alt="Library Management System"/>
+\<img src="[https://keithciceron.vercel.app/images/projects/library-login.png](https://keithciceron.vercel.app/images/projects/library-login.png)" width="100%" alt="Library Management System"/>
 
 ### Library Management System
 
-Web-based library system with authentication, book loans, and librarian management.
+**Library Administration Application**
+
+A web-based management application designed to support library operations, book records, authentication, and borrowing workflows.
 
 `Java` `PHP` `MySQL` `Node.js`
 
-<br/>
+\<sub>Academic Project\</sub>
 
-<sub>School Project</sub>
+\</td>
+\</tr>
+\</table>
 
-</td>
+## Additional Development Works
 
-</tr>
-</table>
+Other repositories and development projects worth exploring.
 
-<br/>
+| Project             | Description                                       | Repository                                                          |
+| ------------------- | ------------------------------------------------- | ------------------------------------------------------------------- |
+| GeoTrack            | Additional geolocation-focused project repository | [Explore](https://github.com/ciceronkeith4-code/GeoTrack)           |
+| GeoTrack 2          | Additional project implementation                 | [Explore](https://github.com/ciceronkeith4-code/GeoTrack-2)         |
+| Satisfaction System | Satisfaction system project repository            | [Explore](https://github.com/ciceronkeith4-code/satisfactionsystem) |
+| Keith Design Hub    | Design and development project                    | [Explore](https://github.com/ciceronkeith4-code/keith-design-hub)   |
 
-<div align="center">
+\<div align="center">
 
-<a href="https://keithciceron.vercel.app">
-<strong>Explore the full portfolio →</strong>
-</a>
+\<a href="[https://keithciceron.vercel.app](https://keithciceron.vercel.app)">
+\<strong>EXPLORE ALL PROJECTS & DEVELOPMENT WORKS →\</strong>
+\</a>
 
-</div>
-
----
-
-# GitHub
-
-## GitHub Stats
-
-<div align="center">
-
-<a href="https://github.com/ciceronkeith4-code">
-
-<img
-  src="./profile/stats.svg"
-  height="180"
-  alt="Keith Ciceron's GitHub Stats"
-/>
-
-</a>
-
-<a href="https://github.com/ciceronkeith4-code">
-
-<img
-  src="./profile/top-langs.svg"
-  height="180"
-  alt="Keith Ciceron's Top Languages"
-/>
-
-</a>
-
-</div>
+\</div>
 
 ---
 
-# Contribution Activity
+# Professional Experience & Achievements
 
-<br/>
+My development journey includes building digital solutions, participating in organizational leadership, and gaining practical software development experience.
 
-<div align="center">
+### Web Development & Dev Assistant Experience
 
-<img
-  src="https://raw.githubusercontent.com/ciceronkeith4-code/ciceronkeith4-code/output/pacman-contribution-graph.svg"
-  width="96%"
-  alt="Pac-Man Contribution Graph"
-/>
+- Developed and improved web-based platforms and application interfaces.
+- Assisted with frontend and backend development.
+- Performed debugging, testing, and functionality improvements.
+- Worked with database-driven application features.
+- Contributed to responsive design and user experience improvements.
 
-</div>
+### Academic & Leadership Recognition
+
+- OAR Scholarship Recipient.
+- Dean's List Recognition.
+- BSIT Program President for Two Terms.
+- TAGASTE Organization President.
+- Developed the official JPCS–SSCR Manila IT Department website and portal.
+
+\<div align="center">
+
+\<a href="[https://keithciceron.vercel.app](https://keithciceron.vercel.app)">
+\<strong>VIEW PROFESSIONAL EXPERIENCE & CERTIFICATIONS →\</strong>
+\</a>
+
+\</div>
 
 ---
 
-# Connect
+# GitHub Achievements & Recognition
 
-<div align="center">
+\<div align="center">
 
-<a href="https://www.facebook.com/keith.ciceron">
-  <img
-    src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"
-    alt="Facebook"
-  />
-</a>
+### GitHub Profile Trophies
 
-<a href="https://www.instagram.com/mon.czii">
-  <img
-    src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"
-    alt="Instagram"
-  />
-</a>
+\<img src="[https://github-profile-trophy.vercel.app/?username=ciceronkeith4-code&theme=algolia&no-frame=true&no-bg=true&margin-w=8](https://github-profile-trophy.vercel.app/?username=ciceronkeith4-code\&theme=algolia\&no-frame=true\&no-bg=true\&margin-w=8)" width="100%" alt="GitHub Profile Trophies"/>
 
-<a href="https://www.tiktok.com/@keith_ciceron">
-  <img
-    src="https://img.shields.io/badge/TikTok-111111?style=for-the-badge&logo=tiktok&logoColor=white"
-    alt="TikTok"
-  />
-</a>
+\<br/>\<br/>
 
-<a href="https://www.linkedin.com/in/keith-ciceron">
-  <img
-    src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
-    alt="LinkedIn"
-  />
-</a>
+### GitHub Statistics
 
-</div>
+\<a href="[https://github.com/ciceronkeith4-code](https://github.com/ciceronkeith4-code)">
+\<img height="180" src="[https://github-readme-stats.vercel.app/api?username=ciceronkeith4-code&show_icons=true&theme=transparent&hide_border=true&rank_icon=github&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=ciceronkeith4-code\&show_icons=true\&theme=transparent\&hide_border=true\&rank_icon=github\&include_all_commits=true)" alt="GitHub Statistics"/>
+\</a>
 
-<br/>
+\<a href="[https://github.com/ciceronkeith4-code](https://github.com/ciceronkeith4-code)">
+\<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ciceronkeith4-code&layout=compact&theme=transparent&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=ciceronkeith4-code\&layout=compact\&theme=transparent\&hide_border=true\&langs_count=8)" alt="Most Used Languages"/>
+\</a>
 
-<div align="center">
+\<br/>\<br/>
 
-**Thanks for visiting.**
+### Contribution Streak
 
-<sub>Designed & built by Keith Ciceron</sub>
+\<img src="[https://streak-stats.demolab.com?user=ciceronkeith4-code&theme=transparent&hide_border=true](https://streak-stats.demolab.com?user=ciceronkeith4-code\&theme=transparent\&hide_border=true)" width="80%" alt="GitHub Contribution Streak"/>
 
-</div>
+\<br/>\<br/>
+
+### Contribution Activity
+
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=ciceronkeith4-code&theme=github-compact&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=ciceronkeith4-code\&theme=github-compact\&hide_border=true\&area=true)" width="100%" alt="GitHub Contribution Activity"/>
+
+\<br/>
+
+### Pac-Man Contribution Graph
+
+\<img src="[https://raw.githubusercontent.com/ciceronkeith4-code/ciceronkeith4-code/output/pacman-contribution-graph.svg](https://raw.githubusercontent.com/ciceronkeith4-code/ciceronkeith4-code/output/pacman-contribution-graph.svg)" width="100%" alt="Pac-Man Contribution Graph"/>
+
+\</div>
+
+---
+
+# Let's Connect
+
+I'm always interested in connecting with developers, organizations, businesses, and individuals who value technology and practical digital solutions.
+
+Whether it's developing a website, building a custom management system, improving an existing application, or collaborating on a development project, I'm open to meaningful opportunities.
+
+\<div align="center">
+
+\<a href="[https://keithciceron.vercel.app](https://keithciceron.vercel.app)"> \<img src="[https://img.shields.io/badge/PORTFOLIO-111827?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/PORTFOLIO-111827?style=for-the-badge\&logo=vercel\&logoColor=white)"/> \</a> \<a href="[https://github.com/ciceronkeith4-code](https://github.com/ciceronkeith4-code)"> \<img src="[https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a> \<a href="[https://www.linkedin.com/in/keith-ciceron](https://www.linkedin.com/in/keith-ciceron)"> \<img src="[https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a> \<a href="mailto\:ciceronkeith4\@gmail.com"> \<img src="[https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a>
+
+\<br/>\<br/>
+
+**Thanks for visiting my GitHub profile!**
+
+Building ideas into meaningful digital solutions.
+
+\<sub>Designed & maintained by Keith Ciceron © 2026\</sub>
+
+\</div>
